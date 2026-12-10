@@ -1,5 +1,9 @@
 
 
+
+		/*-----------------------------------UNIVERSAL STYLES-----------------------------------*/
+
+
 /* BACKGROUND COLOURS */
 
 	.background-dark-red{
@@ -19,6 +23,9 @@
 	}
 
 
+
+
+
 /* TEXT COLOURS */
 
 	.text-white {
@@ -33,7 +40,201 @@
 
 
 
-/* NAV & FOOTER STYLES */
+/* BUTTON & LINK STYLES */
+
+	.button {
+	    padding: 10px 18px 10px 18px;
+	    font-family: "Plus Jakarta Sans", sans-serif;
+	    text-decoration: none;
+	    font-size: 14px;
+	    font-weight: 500;
+	    display: inline-block;
+	    border: none;
+	    border-radius:14px 14px 14px 14px;
+		}
+
+
+	.button-crimson {
+	    background-color: #8B1E1E;
+	    color: white;
+	}
+
+	.button-white {
+	    background-color: #FFFFFF;
+	    color: black;
+	}
+
+
+	.link {
+	    list-style: none;
+	    padding: 0;
+	    margin: 0;
+	    font-family: "Plus Jakarta Sans", sans-serif;
+	    font-size: 20px;
+	    font-weight: 500;
+	    line-height: 28px;
+	    letter-spacing: -0.1px;
+	    width: 100%;
+	    display: flex;
+	    gap: 80px;
+	    justify-content: center;
+	    align-items: center;
+	    text-decoration: none;
+	    color: #8B1E1E;
+	}
+
+	li {
+    list-style: none;
+	}
+
+
+
+/* INPUT STYLES */
+
+input {
+    border: 1px #ffffff;
+    border-radius: 8px;
+    height: 2em;
+    display: block;
+    margin-top: 8px;
+    width: 100%;
+}
+
+
+
+
+
+/* TYPE STYLES */
+
+	h1 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 56px;
+		font-weight: 800;
+		line-height: 64px;
+		letter-spacing: -1.12px; }
+
+	.h1 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 56px;
+		font-weight: 800;
+		line-height: 64px;
+		letter-spacing: -1.12px;  }
+
+
+
+	h2 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 40px;
+		font-weight: 600;
+		line-height: 48px;
+		letter-spacing: -0.8px; 
+		margin-bottom: 12px;}
+
+	.h2 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 40px;
+		font-weight: 600;
+		line-height: 48px;
+		letter-spacing: -0.8px; }
+
+
+
+	h3 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 28px;
+		font-weight: 600;
+		line-height: 36px;
+		letter-spacing: -0.28px; 
+		margin-bottom: 12px; }
+
+	.h3 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 28px;
+		font-weight: 600;
+		line-height: 36px;
+		letter-spacing: -0.28px; }
+
+
+	h4 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 20px;
+		font-weight: 600;
+		line-height: 28px;
+		letter-spacing: -0.1px; 
+		margin-bottom: 12px;}
+
+
+	.h4 {
+		font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 20px;
+		font-weight: 500;
+		line-height: 28px;
+		letter-spacing: -0.1px; }
+
+
+
+	p {
+	    font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 18px;
+		font-weight: 400;
+		line-height: 28px;
+		letter-spacing: 0%;  
+		margin-top: 0; 
+		margin-bottom: 36px;}
+
+
+	.p {
+	    font-family: "Plus Jakarta Sans", sans-serif;
+		font-size: 18px;
+		line-height: 28px;
+		letter-spacing: 0%;  }
+
+
+	.text-align-center {
+	text-align: center;
+	}
+
+
+
+
+	/* IMAGE STYLES */
+
+	.card-img-wrap-square {
+    aspect-ratio: 5 / 5;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 31px ;
+
+	}
+
+
+	.card-img-wrap-rectangle{
+		aspect-ratio: 5 / 3;
+    	width: 100%;
+   	 	overflow: hidden;
+    	border-radius: 31px ;
+	}
+
+	.card-img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+
+	}
+
+
+
+
+
+
+
+
+			/*------------------------------SPECIFIC SECTION STYLES------------------------------*/
+
+
+
+
+/* NAV & FOOTER SPECIFIC STYLES */
 
 .nav-menu { 
     list-style-type: none;
@@ -57,88 +258,428 @@
 
 
 
-/* BUTTON & LINK STYLES */
+/*HERO SECTION SPECIFIC STYLES*/
 
-.button {
-    padding: 10px 18px 10px 18px;
-    font-family: "Plus Jakarta Sans", sans-serif;
-    text-decoration: none;
-    font-size: 14px;
-    display: inline-block;
+
+	.hero-image {
+	    background-image: url(images/cat-and-dog-hero.jpg);
+	    background-size: cover;
+	    background-position: center center;
+	    min-height: 78vh;
+	    margin-top: 40px;
+	    display: flex;
+	    align-items: center;
+	    padding: 0;
+	}
+
+
+	.hero-image h1 {
+	    margin-bottom: 20px;
+	}
+
+	.hero-image p {
+	    margin-bottom: 0;
+	}
+
+	.hero-buttons {
+	    display: flex;
+	    gap: 16px;
+	    margin-top: 54px;
+	    align-items: center;
+	}
+
+	.hero-buttons .button {
+	    padding: 14px 22px;
+	    font-size: 14px;
+	    font-weight: 500;
+	    border-radius: 14px;
+	}
+
+
+
+	.about-hero-image {
+	    background-image: url(images/about-us-hero-image.jpg);
+	    background-size: cover;
+	    background-position: center center;
+	    min-height: 78vh;
+	    margin-top: 40px;
+	    display: flex;
+	    align-items: center;
+	    padding: 0;
+	}
+
+	.about-hero-image .hero-buttons {
+    justify-content: center;
+	}
+
+
+
+
+/*FOOTER SECTION SPECIFIC STYLES*/
+
+.footer {
+    padding: 90px 0 35px;
+    margin-bottom: 0;
+
+}
+
+.footer > .container > .row:first-child {
+    justify-content: space-between;
+}
+
+
+.footer-form {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.footer-form input {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+    height: 40px;
+    padding: 0 14px;
     border: none;
-    border-radius:14px 14px 14px 14px;
+    border-radius: 8px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+.footer-form a {
+    flex-shrink: 0;
+    align-content: center;
+    height: 30px;
 }
 
 
-.button-white {
-    background-color: #FFFFFF; 
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 65px;
 }
 
-.button-crimson {
+.footer-socials img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+
+
+.footer-contact {
+    margin-top: 35px;
+}
+
+.footer-contact p {
+    margin-bottom: 36px;
+}
+
+
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.footer-links li {
+    margin-bottom: 20px;
+}
+
+.footer-link {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #ffffff;
+    text-decoration: underline;
+    display: inline-block;
+    width: auto;
+}
+
+
+.footer-bottom {
+    margin-top: 65px;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+    line-height: 22px;
+    margin: 0;
+}
+
+.footer-charity {
+    text-align: right;
+}
+
+
+/*-------SCARS PROGRAMS SPECIFIC STYLES-------*/
+
+
+
+/* PROGRAM CARDS GRID */
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+
+/* INDIVIDUAL PROGRAM CARD */
+
+.program-card {
+    display: grid;
+    grid-template-columns: 58% 42%;
+    background-color: #58413F;
+    min-height: 570px;
+    overflow: hidden;
+}
+
+
+/* TEXT CONTENT */
+
+.program-content {
+    padding: 40px 44px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+
+.program-content .button {
+    align-self: flex-start;
+    margin-top: 35px;
+    white-space: nowrap;
+    align-content: center;
+    margin-bottom: 25px;
+}
+
+
+/* PROGRAM IMAGE */
+
+.program-image {
+    width: 100%;
+    height: 100%;
+    min-height: 570px;
+    overflow: hidden;
+}
+
+.program-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/*-------UPCOMING EVENTS SPECIFIC STYLES-------*/
+
+
+.upcoming-events img {
+    object-fit: cover;
+}
+
+.upcoming-events .row.background-beige {
+    min-height: 550px;
+}
+
+.upcoming-events .col-lg-5 img {
+    height: 100%;
+}
+
+
+
+
+/* SANCTUARY CAROUSEL */
+
+.sanctuary-carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    margin-top: 30px;
+}
+
+
+/* CENTER IMAGE */
+
+.sanctuary-main {
+    position: absolute;
+    width: 70%;
+    height: 500px;
+    left: 15%;
+    object-fit: cover;
+    z-index: 2;
+}
+
+/* SANCTUARY BUTTON */
+
+.sanctuary-button {
+    width: 70%;
+    margin-left: 15%;
+    margin-top: 20px;
+}
+
+
+/* SIDE IMAGES */
+
+.sanctuary-side {
+    position: absolute;
+    width: 40%;
+    height: 500px;
+    top: 0;
+    object-fit: cover;
+    opacity: 0.5;
+    z-index: 1;
+}
+
+
+/* LEFT IMAGE */
+
+.sanctuary-left {
+    left: -5%;
+}
+
+
+/* RIGHT IMAGE */
+
+.sanctuary-right {
+    right: -5%;
+}
+
+
+/* ARROWS */
+
+.sanctuary-arrow-left {
+    position: absolute;
+    top: 45%;
+    left: 8%;
+    color: white;
+    font-size: 60px;
+    z-index: 3;
+}
+
+.sanctuary-arrow-right {
+    position: absolute;
+    top: 45%;
+    right: 8%;
+    color: white;
+    font-size: 60px;
+    z-index: 3;
+}
+
+
+
+
+/*-----------------ADOPTABLE ANIMALS SPECIFIC SECTION-----------------------*/
+
+.adoptable-section {
+    padding: 120px 0 0;
+    margin-bottom: 50px;
+    border-bottom: 1px solid #000000;
+}
+
+
+
+
+/* SEARCH BAR */
+
+.adopt-search {
+    display: flex;
+    align-items: center;
+    margin-top: 65px;
+    margin-bottom: 70px;
+    width: 100%;
+    height: 86px;
+    padding: 0 44px;
+    box-sizing: border-box;
+    border: 1px solid #111111;
+    border-radius: 26px;
+    background-color: #FFFFFF;
+}
+
+.adopt-search input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background-color: transparent;
+    font-family: "Plus Jakarta Sans", sans-serif;
+	font-size: 18px;
+	line-height: 28px;
+	letter-spacing: 0%;
+    color: #000000;
+    margin: 0;
+}
+
+
+.search-icon {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    flex-shrink: 0;
+    margin-right: 28px;
+}
+
+
+/* CATEGORY FILTERS */
+
+.adopt-categories {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-family: "Plus Jakarta Sans", sans-serif;
+	font-size: 18px;
+	line-height: 28px;
+	letter-spacing: 0%;
+}
+
+
+/* INDIVIDUAL CATEGORY */
+
+.adopt-category {
+    padding: 16px 26px;
+    margin-bottom: 15px;
+    border-radius: 40px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+
+/* ACTIVE CATEGORY */
+
+.adopt-category.active {
     background-color: #8B1E1E;
+    color: #FFFFFF;
 }
 
 
 
 
 
+				/*------------------------------MOBILE STYLES------------------------------*/
 
 
 
 
-/* TYPE STYLES */
-
-	h1 {
-		font-family: "Plus Jakarta Sans", sans-serif;
-		font-size: 56;
-		font-weight: 800;
-		line-height: 64px;
-		letter-spacing: -1.12px; }
-
-	.h1 {
-		font-family: "Plus Jakarta Sans", sans-serif;
-		font-size: 56;
-		font-weight: 800;
-		line-height: 64px;
-		letter-spacing: -1.12px;  }
+@media (max-width: 478px) {
 
 
 
-	h2 {
-		font-family: "Plus Jakarta Sans", sans-serif;
-		font-size: 40;
-		font-style: Bold;
-		line-height: 48px;
-		letter-spacing: -0.8px; }
-
-	.h2 {
-		font-family: "Plus Jakarta Sans", sans-serif;
-		font-size: 40;
-		font-style: Bold;
-		line-height: 48px;
-		letter-spacing: -0.8px; }
-
-
-	p {
-	    font-family: "Plus Jakarta Sans", sans-serif;
-		font-size: 18;
-		line-height: 28px;
-		letter-spacing: 0%;  }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+}
 
 
 
