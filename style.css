@@ -83,6 +83,22 @@
 	    color: #8B1E1E;
 	}
 
+	.link-right {
+	    list-style: none;
+	    padding: 0;
+	    margin: 0;
+	    font-family: "Plus Jakarta Sans", sans-serif;
+	    font-size: 20px;
+	    font-weight: 500;
+	    line-height: 28px;
+	    letter-spacing: -0.1px;
+	    width: 100%;
+	    display: flex;
+	    gap: 80px;
+	    text-decoration: none;
+	    color: #8B1E1E;
+	}
+
 	li {
     list-style: none;
 	}
@@ -147,12 +163,16 @@ input {
 		letter-spacing: -0.28px; 
 		margin-bottom: 12px; }
 
-	.h3 {
+
+		.h3 {
 		font-family: "Plus Jakarta Sans", sans-serif;
 		font-size: 28px;
 		font-weight: 600;
 		line-height: 36px;
-		letter-spacing: -0.28px; }
+		letter-spacing: -0.28px; 
+		margin-bottom: 12px; }
+
+	
 
 
 	h4 {
@@ -186,8 +206,14 @@ input {
 	.p {
 	    font-family: "Plus Jakarta Sans", sans-serif;
 		font-size: 18px;
+		font-weight: 400;
 		line-height: 28px;
-		letter-spacing: 0%;  }
+		letter-spacing: 0%;  
+		margin-top: 0; 
+		margin-bottom: 36px;}
+
+
+	
 
 
 	.text-align-center {
@@ -594,10 +620,10 @@ input {
 .adopt-search {
     display: flex;
     align-items: center;
-    margin-top: 65px;
-    margin-bottom: 70px;
+    margin-top: 40px;
+    margin-bottom: 100px;
     width: 100%;
-    height: 86px;
+    height: 70px;
     padding: 0 44px;
     box-sizing: border-box;
     border: 1px solid #111111;
@@ -664,6 +690,280 @@ input {
 .adopt-category.active {
     background-color: #8B1E1E;
     color: #FFFFFF;
+}
+
+
+
+/*-------ALL ANIMALS SECTION-------*/
+
+.adopt-animals-section {
+    padding: 50px 0;
+    margin-bottom: 35px;
+}
+
+
+/* ANIMAL CARD */
+
+.adopt-card {
+    width: 100%;
+}
+
+
+/* CARD IMAGE */
+
+.adopt-card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* ADOPTION STATUS BADGE */
+
+.adopt-status {
+    position: absolute;
+    top: 25px;
+    left: 28px;
+    background-color: #E8F5EE;
+    color: #176B52;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+}
+
+
+
+.adopt-status-closed {
+    position: absolute;
+    top: 25px;
+    left: 28px;
+    background-color: #F8DCE2;
+    color: #7A0412;
+    padding: 5px 14px;
+    border-radius: 30px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+
+
+/* ANIMAL INFORMATION */
+
+.adopt-card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 28px;
+    margin-bottom: 28px;
+}
+
+
+/* LEFT INFORMATION */
+
+.adopt-card-left {
+    width: 60%;
+}
+
+
+.adopt-card-left h3 {
+    margin-top: 0;
+    margin-bottom: 2px;
+}
+
+
+.adopt-card-left p {
+    margin: 0;
+}
+
+
+/* RIGHT INFORMATION */
+
+.adopt-card-right {
+    width: 35%;
+    text-align: right;
+}
+
+
+.adopt-card-right p {
+    margin: 0;
+}
+
+
+/* GENDER */
+
+.adopt-card-gender {
+    border-bottom: 1px solid #000000;
+    padding-bottom: 4px;
+}
+
+
+/* AGE */
+
+.adopt-card-age {
+    padding-top: 4px;
+}
+
+
+/* LEARN MORE BUTTON */
+
+.adopt-card-button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #8B1E1E;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    padding: 14px 20px;
+    border-radius: 14px;
+}
+
+
+.load-more-button {
+    display: block;
+    width: 20%;
+    margin: 95px auto 0;
+    padding: 20px 30px;
+    background-color: #FFFFFF;
+    color: #000000;
+    border: 2px solid #7A0412;
+    border-radius: 50px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    padding: 14px 20px;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+
+
+
+/*-------TESTIMONIALS SECTION-------*/
+
+
+/* CAROUSEL WRAPPER */
+
+.testimonial-carousel {
+    position: relative;
+    width: 85%;
+    margin: 50px auto 0;
+}
+
+
+/* TESTIMONIAL CARD */
+
+.testimonial-card {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: #FFDDB6;
+    padding: 65px 70px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+
+/* LEFT SIDE: PERSON */
+
+.testimonial-person {
+    flex: 0 0 28%;
+    text-align: center;
+}
+
+
+/* PERSON IMAGE */
+
+.testimonial-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 31px;
+    margin-bottom: 20px;
+}
+
+
+/* PERSON NAME */
+
+.testimonial-person h3 {
+    margin: 0 0 5px;
+}
+
+
+/* PERSON ROLE */
+
+.testimonial-role {
+    font-weight: 600;
+    color: #7A0412;
+    margin: 0;
+}
+
+
+/* RIGHT SIDE: TESTIMONIAL */
+
+.testimonial-content {
+    flex: 1;
+    
+}
+
+
+/* STARS */
+
+.testimonial-stars {
+    color: #F5A623;
+    font-size: 50px;
+    line-height: 44px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+
+/* QUOTE */
+
+.testimonial-quote {
+    font-size: 18px;
+    line-height: 31px;
+    font-style: italic;
+    font-weight: 400;
+    margin: 0;
+}
+
+
+/* CAROUSEL ARROWS */
+
+.testimonial-arrow {
+    position: absolute;
+    top: 50%;
+    color: #000000;
+    font-size: 50px;
+    font-weight: 400;
+    text-decoration: none;
+    line-height: 1;
+}
+
+
+/* LEFT ARROW */
+
+.testimonial-arrow-left {
+    left: -12%;
+}
+
+
+/* RIGHT ARROW */
+
+.testimonial-arrow-right {
+    right: -12%;
 }
 
 
