@@ -164,10 +164,21 @@
 
 
 
+.i-sm-none {
+    display: none;
+}
+
+
+
 /*--------SMARTPHONE--------*/
 
 
 @media screen and (max-width: 478px) {
+
+
+	.i-sm-none {
+    display: block;
+	}
 
 	.col-sm-1 {
 		flex: 0 0 8.33%;

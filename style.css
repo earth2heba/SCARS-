@@ -120,6 +120,7 @@ input {
 
 
 
+
 /* TYPE STYLES */
 
 	h1 {
@@ -230,6 +231,7 @@ input {
     width: 100%;
     overflow: hidden;
     border-radius: 31px ;
+    margin-top: 50px;
 
 	}
 
@@ -277,6 +279,17 @@ input {
 
    .nav-menu a { color: #ffffff; 
 	             text-decoration: none}
+
+
+
+	.nav-hamburger {
+	    display: none;
+	}
+
+	.hamburger {
+	    display: block;
+	    margin-left: auto;
+	}
 
 
 
@@ -541,8 +554,9 @@ input {
     width: 70%;
     height: 500px;
     left: 15%;
-    object-fit: cover;
+    object-fit: contain;
     z-index: 2;
+    opacity: 1;
 }
 
 /* SANCTUARY BUTTON */
@@ -558,11 +572,8 @@ input {
 
 .sanctuary-side {
     position: absolute;
-    width: 40%;
     height: 500px;
     top: 0;
-    object-fit: cover;
-    opacity: 0.5;
     z-index: 1;
 }
 
@@ -587,18 +598,20 @@ input {
     position: absolute;
     top: 45%;
     left: 8%;
-    color: white;
+    color: black;
     font-size: 60px;
     z-index: 3;
+    cursor: pointer;
 }
 
 .sanctuary-arrow-right {
     position: absolute;
     top: 45%;
     right: 8%;
-    color: white;
+    color: black;
     font-size: 60px;
     z-index: 3;
+    cursor: pointer;
 }
 
 
@@ -970,6 +983,25 @@ input {
 
 
 
+.foster-process-image {
+	    display: block;
+	    width: 618px;
+	    
+	}
+
+
+
+
+
+
+/* Hide mobile-only elements on desktop */
+.i-sm-none {
+    display: none;
+}
+
+
+
+
 				/*------------------------------MOBILE STYLES------------------------------*/
 
 
@@ -977,9 +1009,469 @@ input {
 
 @media (max-width: 478px) {
 
+	 /* Hide desktop-only elements */
+    .u-sm-none {
+        display: none;
+    }
+
+    /* Show mobile-only elements */
+    .i-sm-none {
+        display: block;
+    }
+
+	.nav-hamburger {
+        display: block;
+        position: absolute;
+        right: 0;
+        width: 32px;
+        max-width: 32px;
+        padding: 0;
+        margin: 0;
+    }
 
 
+	.hamburger {
+	    display: block;
+	    margin-left: auto;
 }
+
+	 /* GENERAL LAYOUT */
+
+    html, body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .section {
+        padding: 35px 0;
+        margin-bottom: 20px;
+    }
+
+    .section-2 {
+        padding: 35px 0;
+    }
+
+
+    /* NAVIGATION */
+
+    .nav-section {
+        padding: 12px 0;
+    }
+
+    .nav-mobile-row {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+	.nav-mobile-row .nav-logo {
+	    flex: 0 0 100%;
+	    width: 100%;
+	    max-width: 100%;
+	    display: flex;
+	    justify-content: center;
+	    align-items: center;
+	}
+
+	.nav-mobile-row .nav-logo a {
+	    display: block;
+	    width: 145px;
+	}
+
+	.nav-mobile-row .nav-logo img {
+	    display: block;
+	    width: 100% !important;
+	    height: auto;
+	}
+
+	
+	.nav-mobile-toggle {
+	    position: absolute;
+	    right: 0;
+	    top: 50%;
+	    transform: translateY(-50%);
+	    width: auto;
+	    max-width: none;
+	    flex: 0 0 auto;
+	    padding: 0;
+	    margin-right: 20px;
+	}
+
+	.hamburger {
+	    display: block;
+	    margin: 0;
+	}
+
+   
+
+    /* HERO SECTION */
+
+    .hero-image {
+        min-height: 550px;
+        margin-top: 20px;
+        padding: 45px 0;
+        background-position: 60% center;
+    }
+
+    .hero-image h1 {
+        font-size: 36px;
+        line-height: 1.15;
+    }
+
+    .hero-image p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+
+    .about-hero-image {
+    min-height: 420px;
+    height: auto;
+    margin-top: 20px;
+    padding: 45px 0;
+    background-position: center center;
+    background-size: cover;
+	}
+
+	.about-hero-image h1 {
+	    font-size: 36px;
+	    line-height: 1.2;
+	    margin-bottom: 15px !important;
+	}
+
+	.about-hero-image p {
+	    font-size: 15px;
+	    line-height: 1.6;
+	    margin-bottom: 0;
+	}
+
+	.about-hero-image .hero-buttons {
+	    justify-content: center;
+	    align-items: center;
+	    width: 100%;
+		}
+
+
+
+    /* STATISTICS */
+
+    .info-numbers h2 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .info-numbers .row {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+	}
+
+	.info-numbers .col {
+	    padding-top: 0;
+	    padding-bottom: 0;
+	}
+
+
+    /* IMAGE CARDS */
+
+    .card-img-wrap-square {
+        margin-bottom: 12px;
+         margin-top: 35px
+    }
+
+    .card-img-wrap-rectangle {
+        margin-bottom: 20px;
+    }
+
+
+    .card-img-wrap-square + li {
+    margin-top: 18px;
+    
+	}
+
+
+    /* SANCTUARY SECTION */
+
+    .background-crimson h2 {
+        font-size: 32px;
+        line-height: 1.2;
+    }
+
+
+    /* UPCOMING EVENTS */
+
+    .upcoming-events .row.background-beige {
+        min-height: auto;
+    }
+
+    .upcoming-events .col-lg-5 img {
+        width: 100%;
+        height: 260px !important;
+        object-fit: cover;
+    }
+
+    .upcoming-events .col-lg-7 {
+        padding: 28px 24px !important;
+    }
+
+    .upcoming-events .col-lg-7 > a.button {
+        position: static !important;
+        margin-top: 25px;
+    }
+
+
+    /* SCARS PROGRAMS */
+
+    .programs-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .program-card {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .program-content {
+        padding: 28px 24px;
+        gap: 20px;
+    }
+
+    .program-content h4 {
+        margin-top: 0 !important;
+    }
+
+    .program-content .button {
+        margin-top: 10px;
+        margin-bottom: 0;
+        white-space: normal;
+    }
+
+    .program-image {
+        height: 230px;
+        min-height: 230px;
+    }
+
+    .program-image img {
+        height: 100%;
+    }
+
+
+    /* CHARITY RAFFLE */
+
+    .section-2 .row-align-end {
+        align-items: flex-start;
+    }
+
+    .section-2 .button {
+        margin-top: 15px;
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+        padding: 45px 0 25px;
+        margin-bottom: 0px;
+    }
+
+
+
+    .footer-form {
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .footer-form input {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    .footer-socials {
+        margin-top: 30px;
+    }
+
+    .footer-contact {
+        margin-top: 20px;
+    }
+
+    .footer-bottom {
+        margin-top: 35px;
+    }
+
+    .footer-charity {
+        text-align: left;
+    }
+
+
+
+	.our-values-mobile h4{
+	    margin-bottom: 10px;
+	}
+
+	.our-values-mobile p{
+	    margin-bottom: 80px;
+	}
+
+
+	/* SANCTUARY CAROUSEL */
+
+	.sanctuary-carousel {
+	    height: 300px;
+	    margin-top: 10px;
+	}
+
+	.sanctuary-main {
+	    width: 95%;
+	    height: 300px;
+	    left: 2.5%;
+	    object-fit: contain;
+	}
+
+	.sanctuary-button {
+	    width: 100%;
+	    margin-left: 0;
+	    margin-top: 5px;
+	    text-align: center;
+	}
+
+
+
+	.adopt-mobile-filter {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+	}
+
+	.adopt-mobile-filter img {
+	    width: 38px;
+	    height: 38px;
+	    object-fit: contain;
+	}
+
+	.adopt-animals-section h2 {
+    margin-bottom: 15px;
+	}
+
+	.adopt-animals-section .card-img-wrap-square {
+	    margin-top: 0;
+	}
+
+	.adopt-animals-section .adopt-card {
+    margin-bottom: 80px;
+	}
+
+	
+
+	.load-more-button {
+    width: 100%;
+    max-width: 280px;
+    margin: 20px auto 0;
+    white-space: nowrap;
+	}
+
+
+	.adoption-help li {
+    margin-top: 10px;
+    margin-bottom: 35px;
+	}
+
+	.adoption-help p{
+		margin-bottom: 10px;
+	}
+
+
+
+
+	.foster-steps {
+    row-gap: 55px;
+	}
+
+
+	.foster-process-image {
+	    display: block;
+	    width: 100%;
+	    max-width: 350px;
+	    height: auto;
+	    margin: 0 auto;
+	}
+
+
+
+		/* TESTIMONIALS */
+
+	.testimonial-carousel {
+	    width: 100%;
+	    margin: 30px auto 0;
+	}
+
+	.testimonial-card {
+	    flex-direction: column;
+	    gap: 25px;
+	    padding: 30px 22px;
+	    width: 100%;
+	}
+
+	.testimonial-person {
+	    flex: none;
+	    width: 100%;
+	}
+
+	.testimonial-image {
+	    width: 140px;
+	    height: 140px;
+	    margin: 0 auto 15px;
+	}
+
+	.testimonial-content {
+	    width: 100%;
+	}
+
+	.testimonial-stars {
+	    font-size: 36px;
+	    line-height: 40px;
+	    text-align: center;
+	}
+
+	.testimonial-quote {
+	    font-size: 15px;
+	    line-height: 25px;
+	}
+
+	.testimonial-person h3 {
+	    font-size: 22px;
+	    line-height: 28px;
+	}
+
+	.testimonial-arrow {
+	    font-size: 36px;
+	    top: 50%;
+	}
+
+	.testimonial-arrow-left {
+	    left: -12px;
+	}
+
+	.testimonial-arrow-right {
+	    right: -12px;
+	}
+	
+
+}	
 
 
 
